@@ -78,35 +78,35 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **核心命題（Core proposition）**：Every competency claim must point to a deliverable
 - **如何使用（How to use it）**：Answer interviews as claim → deliverable → verifiable detail
 - **邊界與失效條件（Boundary）**：A claim without a deliverable gets deleted, not decorated
-- **自檢句（Self-check）**：若把這個模型拿走，我的結論還剩下甚麼可驗證的證據？答不出，便先降級結論強度。
+- **自檢（核心心智模型 1：Evidence Chain over Adjectives 證據鏈）**：面試前用一分鐘講出「Every competency claim must point to a deliverable」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
 
 ### 核心心智模型 2：Honest Equivalence 誠實等效
 
 - **核心命題（Core proposition）**：A 12-week self-study programme equivalent in scope is not a conferred degree
 - **如何使用（How to use it）**：State the self-study nature plainly when asked
 - **邊界與失效條件（Boundary）**：Ambiguity here zeroes the credibility of everything else
-- **自檢句（Self-check）**：若把這個模型拿走，我的結論還剩下甚麼可驗證的證據？答不出，便先降級結論強度。
+- **自檢（核心心智模型 2：Honest Equivalence 誠實等效）**：面試前用一分鐘講出「A 12-week self-study programme equivalent in scope is not a conferred degree」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
 
 ### 核心心智模型 3：Bridge Positioning 橋樑定位
 
 - **核心命題（Core proposition）**：Value lies in bridging traditional finance and Web3 markets
 - **如何使用（How to use it）**：Show both vocabularies and translate between them
 - **邊界與失效條件（Boundary）**：Bridging without depth on either side reads as shallowness
-- **自檢句（Self-check）**：若把這個模型拿走，我的結論還剩下甚麼可驗證的證據？答不出，便先降級結論強度。
+- **自檢（核心心智模型 3：Bridge Positioning 橋樑定位）**：面試前用一分鐘講出「Value lies in bridging traditional finance and Web3 markets」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
 
 ### 核心心智模型 4：Toolchain Loop 工具閉環
 
 - **核心命題（Core proposition）**：Dashboard produces signals, agent executes, paper explains
 - **如何使用（How to use it）**：Demo in data-flow order
 - **邊界與失效條件（Boundary）**：Isolated artefacts persuade half as much
-- **自檢句（Self-check）**：若把這個模型拿走，我的結論還剩下甚麼可驗證的證據？答不出，便先降級結論強度。
+- **自檢（核心心智模型 4：Toolchain Loop 工具閉環）**：面試前用一分鐘講出「Dashboard produces signals, agent executes, paper explains」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
 
 ### 核心心智模型 5：Availability as Signal 到職訊號
 
 - **核心命題（Core proposition）**：Full-time from September 2026, collaborations immediately
 - **如何使用（How to use it）**：Offer concrete scheduling options
 - **邊界與失效條件（Boundary）**：Vague availability reads as unpreparedness
-- **自檢句（Self-check）**：若把這個模型拿走，我的結論還剩下甚麼可驗證的證據？答不出，便先降級結論強度。
+- **自檢（核心心智模型 5：Availability as Signal 到職訊號）**：面試前用一分鐘講出「Full-time from September 2026, collaborations immediately」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
 
 ## 3 個根本分歧（Three Fundamental Disagreements）
 
@@ -115,21 +115,21 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **立場甲（Position A）**：Deliverables prove capability; credential form is secondary
 - **立場乙（Position B）**：Unverifiable self-study shifts risk to the employer
 - **裁決測試（Decisive test）**：Lower verification cost with inspectable artefacts and live walkthroughs
-- **本文件的暫定態度**：不靠修辭站隊；把分歧寫成可觀察的預測，待新證據出現再修訂，並保留舊版本供對照。
+- **本文件的暫定態度（根本分歧 1：How should self-study be valued in hiring?）**：先按裁決測試行動——Lower verification cost with inspectable artefacts and live walkthroughs；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
 
 ### 根本分歧 2：Is ICT a professional skill or retail-trading dialect?
 
 - **立場甲（Position A）**：Liquidity and order-flow analysis is institutional language
 - **立場乙（Position B）**：The ICT label may be discounted by institutions
 - **裁決測試（Decisive test）**：Restate in generic order-flow terms and show detection logic
-- **本文件的暫定態度**：不靠修辭站隊；把分歧寫成可觀察的預測，待新證據出現再修訂，並保留舊版本供對照。
+- **本文件的暫定態度（根本分歧 2：Is ICT a professional skill or retail-trading dialect?）**：先按裁決測試行動——Restate in generic order-flow terms and show detection logic；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
 
 ### 根本分歧 3：Breadth (digital economics) or depth (quant)?
 
 - **立場甲（Position A）**：Web3 roles reward cross-domain understanding
 - **立場乙（Position B）**：Specialisation is easier to hire
 - **裁決測試（Decisive test）**：Reorder emphasis per role without changing facts
-- **本文件的暫定態度**：不靠修辭站隊；把分歧寫成可觀察的預測，待新證據出現再修訂，並保留舊版本供對照。
+- **本文件的暫定態度（根本分歧 3：Breadth (digital economics) or depth (quant)?）**：先按裁決測試行動——Reorder emphasis per role without changing facts；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
 
 ## 形式模型與方程（Formal Models）
 
@@ -279,61 +279,61 @@ pie title 注意力分配 Attention allocation (illustrative)
 
 State plainly: a rigorous 12-week self-study programme covering the scope of PolyU's MSc in Digital Economics — platform economy, data monetization, metaverse business models, econometrics — with inspectable deliverables, and no claim of a conferred degree. The honest boundary protects every other claim.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 1：How do you answer questions about 'equivalent to an MSc'?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 2：What is the research paper's one-sentence thesis?
 
 Applying ICT Smart Money Concepts with the OpenClaw agent to analyse liquidity dynamics in Hong Kong crypto markets — problem, method and finding in one breath, detail on demand.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 2：What is the research paper's one-sentence thesis?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 3：How is the dashboard's detection logic validated?
 
 Explain how Order Block and Fair Value Gap definitions became code conditions, how the JSON signal schema is designed, and how false positives are handled. Logic you can walk through beats accuracy you merely claim.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 3：How is the dashboard's detection logic validated?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 4：What do paper-trading results prove and not prove?
 
 They prove the system runs, rules execute and logs audit. They do not prove live profitability. Volunteering the second half is exactly the honesty quant roles screen for.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 4：What do paper-trading results prove and not prove?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 5：What is the econometric model's main limitation?
 
 Identification: AI adoption and workforce change may be jointly driven. Naming the limitation and an improvement path (instruments, panel fixed effects) shows method training, not just regression-running.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 5：What is the econometric model's main limitation?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 6：Why Hong Kong Web3 specifically?
 
 VASP licensing, the e-HKD pilot and licensed local platforms give regulatory clarity; compliance-aware quant and research talent has durable value in a regulated hub.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 6：Why Hong Kong Web3 specifically?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 7：How do mindmaps demonstrate value?
 
 The AI Use-Case and Metaverse Ecosystem maps show structured synthesis; walk one branch deep in interview to prove judgement behind the diagram.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 7：How do mindmaps demonstrate value?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 8：What can you do before September 2026?
 
 The original offers internships, research collaborations and consulting immediately — convert 'immediately' into schedulable hours and deliverables.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 8：What can you do before September 2026?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 9：Do three target roles look unfocused?
 
 Quantitative Analyst, Trading Strategist and Web3 Research Analyst share one evidence chain — strategy, code, research. Reorder emphasis per application; facts stay fixed.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 9：Do three target roles look unfocused?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ### 深度問題 10：How do you use five interview minutes?
 
 One minute background and honest positioning, two on the deliverable chain (paper → dashboard → agent), one on regulation, one on availability and questions. Allocation itself signals judgement.
 
-**追問**：若答案與我的偏好相反，我願意改哪一個具體行為？把行為寫下來，才算答完。
+**追問（深度問題 10：How do you use five interview minutes?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
 ## Deep Dive 專題（Five Deep Dives）
 
@@ -405,7 +405,7 @@ One page forces selection: five deliverables, four competencies, objective, avai
 
 **例子／對照（Example）**：Stuffing appendix material back into the submission version destroys its one-page advantage; keep the division of labour.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 1：The one-page constraint）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 2：Identity and contact consistency
 
@@ -413,7 +413,7 @@ Name, email, LinkedIn and GitHub must match across platforms; cross-checking is 
 
 **例子／對照（Example）**：Open every link before sending and proofread the email character by character — cheapest check, highest return.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 2：Identity and contact consistency）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 3：What 'rigorous' must mean
 
@@ -421,7 +421,7 @@ Rigour is proven by structure: twelve themed weeks, deliverables, a paper and co
 
 **例子／對照（Example）**：Present one through-line: concepts → tools → integration → paper, showing design rather than scattered learning.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 3：What 'rigorous' must mean）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 4：Translating ICT into generic language
 
@@ -429,7 +429,7 @@ Order Block, Fair Value Gap and liquidity translate to order-flow zones, imbalan
 
 **例子／對照（Example）**：If the interviewer does not use the ICT frame, switch dialect immediately — same content, different labels.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 4：Translating ICT into generic language）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 5：Showing Python automation
 
@@ -437,7 +437,7 @@ Present three things: inputs, logic conditions, and how JSON output is consumed 
 
 **例子／對照（Example）**：Prepare one signal's full journey: candles → detection → JSON → agent decision → log, in five steps.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 5：Showing Python automation）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 6：Regulation as working knowledge
 
@@ -445,7 +445,7 @@ VASP, PDPO and e-HKD must each connect to a work scene: VASP bounds what a platf
 
 **例子／對照（Example）**：In research work, regulatory change is a layer of the analysis framework, not background decoration.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 6：Regulation as working knowledge）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 7：The objective sentence's risk
 
@@ -453,7 +453,7 @@ Seeking opportunities to apply quant strategies, AI automation and digital-econo
 
 **例子／對照（Example）**：Concretise orally; keep the submission version concise and let the interview do the landing.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 7：The objective sentence's risk）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 8：Internship-to-full-time narrative
 
@@ -461,7 +461,7 @@ Immediate internship, full-time from September: the narrative is prove first, th
 
 **例子／對照（Example）**：Define internship output in advance so conversion rests on evidence, not impressions.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 8：Internship-to-full-time narrative）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 9：Reviewing rejections
 
@@ -469,7 +469,7 @@ Silence after applying triggers review of three things: role fit, evidence-chain
 
 **例子／對照（Example）**：Log every application's target, version and reply — run the job search with the same journal discipline as trading.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 9：Reviewing rejections）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ### 詳解 10：Maintaining the appendix boundary
 
@@ -477,7 +477,7 @@ The appendix may evolve with interview experience; the submission original does 
 
 **例子／對照（Example）**：After each interview, add new questions to your personal notes so the appendix sharpens with use.
 
-**常見誤讀（Common misreading）**：把本節當口號背誦而不代入數字與日期，便失去它作為判準的用途。
+**常見誤讀（詳解 10：Maintaining the appendix boundary）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
 ## Closing 結語
 
