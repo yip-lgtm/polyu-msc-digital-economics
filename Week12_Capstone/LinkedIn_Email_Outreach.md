@@ -433,6 +433,87 @@ yipsaba@polyu-msc.ai
 
 ---
 
+## Front Section — English Translation of the Chinese Text Above （前段中文英譯）
+
+*The templates above are left exactly as written so they can be copied and sent. What follows in this section is a faithful English rendering of the Chinese text in that front section, in the same order; it is for reference and is not a replacement template. Bracketed fields are kept as bracketed fields, and no experience, credential, or contact detail has been added.*
+
+### Opening notes
+
+- 5 LinkedIn connections + 5 emails — ready to send immediately.
+- Update: this integrates the 15-day paper trading results (66.7% win rate, +4.8% P&L, max DD -2.1%).
+- Ready to copy and paste.
+- This version keeps all of the outreach scripts usable and preserves the original intent of the personal details (names, email address, links, and numbers are unchanged), and after the scripts it adds deeper analysis: why they are ordered this way, the persuasive structure of each message, and methods for follow-up and review. Before sending, all that is needed is to replace the bracketed variables with the recipient's details.
+
+### Discipline in using the numbers
+
+Discipline in using the numbers: these are 15-day paper trading results, so when applying, state the environment and the period; 47 signals produced only 12 executed trades, which shows that selectivity itself is evidence of discipline, and this point should be raised proactively in an interview.
+
+### LinkedIn connection requests (5 — all in English)
+
+The five LinkedIn messages themselves are already in English, so they need no translation. Their section labels read, in order: HashKey Exchange — HR / Talent Acquisition; OSL — Talent / HR; Animoca Brands — Talent Acquisition; Foresight Ventures — Investment Analyst; and HKMA — Digital Currency Team.
+
+### Email applications (5 — a mix of Chinese and English)
+
+The Animoca Brands and Foresight Ventures emails are already in English. The three Chinese emails, and the Chinese subject lines, are rendered below.
+
+#### 1. HashKey Exchange (Chinese version — a local company)
+
+Subject, in English: [Application] Quantitative Analyst / Trading Strategist — 12 weeks of digital economics + ICT + OpenClaw + a 66.7% win rate in 15-day paper trading.
+
+Dear Sir or Madam,
+
+I write to ask your company to consider my application for the position of Quantitative Analyst / Trading Strategist.
+
+I am a master's student in digital economics at The Hong Kong Polytechnic University. Over the past 12 weeks I have completed a highly challenging self-study programme equivalent in content to PolyU's MSc in Digital Economics. During that time I focused on combining ICT Smart Money Concepts with the OpenClaw AI Trading Agent to analyse liquidity dynamics in Hong Kong's cryptocurrency market and institutional "Smart Money" manipulation.
+
+My OpenClaw AI Trading Agent has just completed a 15-day paper trading test (1-15 June 2026): 12 trades with a 66.7% win rate (8 wins, 4 losses); an average risk-reward of 1:2.3; net P&L of +4.8% (based on a 0.75% risk setting per trade); a maximum drawdown of -2.1%; BTC-USD performing strongest (80% win rate, +3.1%); Order Block + FVG confluence at the core of 7 of the 8 winning trades; and, after adding a Higher Timeframe Bias Filter, a win rate rising from 50% to 75%. The detailed results are at the GitHub link given in the original.
+
+Other main outcomes include an 8-12 page research paper on applying ICT Smart Money Concepts combined with the OpenClaw AI Trading Agent in Hong Kong's Web3 market; a real-time Python ICT dashboard (Order Block + FVG detection); and econometric analysis of the impact of AI adoption on firms' workforce structure.
+
+I have attached a one-page summary (in Chinese and English), the research paper, and my GitHub portfolio, at the GitHub link given in the original. I am particularly drawn to HashKey because of its strategic positioning after obtaining its VASP licence, its emphasis on institutional-grade trading infrastructure, and its vision for combining Web3 with AI. I hope to have the opportunity to show your company further how my quantitative research and AI automation abilities could contribute to your team. Yours faithfully, Saba Yip, with the email address, the bracketed phone number field, and the LinkedIn and GitHub details exactly as shown in the original.
+
+#### 2. OSL (Chinese version)
+
+Subject, in English: [Application] Quantitative Analyst — PolyU MSc + ICT + OpenClaw + a 66.7% win rate in 15-day paper trading.
+
+Dear Sir or Madam,
+
+I am Saba Yip, currently studying on the master's programme in digital economics at The Hong Kong Polytechnic University, and I hereby apply for your company's position of Quantitative Analyst / Trading Strategist.
+
+I am passionate about Hong Kong's Web3 and digital asset industry. Over the past 12 weeks I have completed an intensive self-study programme equivalent to PolyU's MSc programme, and achieved concrete results in the following areas: 12 trades with a 66.7% win rate (8W/4L); net P&L of +4.8% with a maximum drawdown of -2.1%; an average R:R of 1:2.3, with BTC-USD at an 80% win rate (+3.1%); high-confluence (4/5) setups reaching an 83% win rate; the HTF Bias Filter lifting the win rate from 50% to 75%; and the detailed results at the GitHub link given in the original.
+
+I have completed an 8-12 page research paper entitled, in English, "The Application of ICT Smart Money Concepts Combined with the OpenClaw AI Trading Agent in Hong Kong's Web3 Market". The paper covers the ICT theoretical framework, the OpenClaw system architecture (Perception, then Reasoning, then Action), empirical analysis of the Hong Kong market (15 FVGs on MES=F), and 14 policy recommendations for the HKMA, the SFC, and InnovateHK.
+
+I have deployed an OpenClaw AI trading agent (operating on HashKey since March 2025) using an ICT Smart Money strategy; developed Python ICT Dashboard V2, able to detect Order Blocks and Fair Value Gaps in real time; and built several OLS regression models exploring the impact of AI adoption on the labour market.
+
+I am familiar with Hong Kong's VASP licensing regime, the PDPO privacy ordinance, the e-HKD digital Hong Kong dollar trial, and the stablecoin ordinance that took effect in 2025. Enclosed are my one-page summary, the research paper, and the GitHub portfolio link given in the original. It would be an honour to be granted an interview. Yours faithfully, Saba Yip, with the email address exactly as shown in the original.
+
+#### 5. HKMA (Chinese version — a government institution)
+
+Subject, in English: [Application] Research Analyst / Policy Analyst — digital economics + Web3 + AI + quantitative trading (validated by 15-day paper trading).
+
+Dear Sir or Madam,
+
+I am Saba Yip, currently studying on the master's programme in digital economics at The Hong Kong Polytechnic University, and I hereby apply for your institution's position of Research Analyst / Policy Analyst.
+
+I am passionate about Hong Kong's digital currency and Web3 policy. Over the past 12 weeks I have completed an intensive self-study programme equivalent to PolyU's MSc programme, with research areas including an in-depth analysis of the e-HKD trial's impact on AI agents and RWA tokenisation, and five policy recommendations provided for the HKMA (programmable money, AI trading standards, an RWA framework, and so on); familiarity with the SFC's licensing regime for virtual asset trading platforms; and, in the research paper, 14 policy recommendations covering AI transparency, audit trails, sandboxes, and more.
+
+My OpenClaw AI Trading Agent has completed 15 days of validation (1-15 June 2026): 12 trades, a 66.7% win rate, net P&L of +4.8%, and a maximum drawdown of -2.1%; intelligent detection of Order Blocks and Fair Value Gaps, with an average R:R of 1:2.3; the Higher Timeframe Bias Filter lifting the win rate from 50% to 75%; and proof that an AI agent can generate a positive expectancy at controlled risk in a regulated Web3 environment. The detailed results are at the GitHub link given in the original.
+
+I have completed an 8-12 page research paper entitled, in English, "The Application of ICT Smart Money Concepts Combined with the OpenClaw AI Trading Agent in Hong Kong's Web3 Market". Enclosed are my one-page summary, the research paper, and the GitHub portfolio link given in the original. It would be an honour to be granted an interview. Yours faithfully, Saba Yip, with the email address exactly as shown in the original.
+
+### Application checklist
+
+Day 1 (today) — 5 LinkedIn connections + 2 emails: LinkedIn 1, HashKey Exchange; LinkedIn 2, OSL; LinkedIn 3, Animoca Brands; LinkedIn 4, Foresight Ventures; LinkedIn 5, HKMA; Email 1, HashKey (in Chinese); Email 2, OSL (in Chinese).
+
+Day 2 — 3 emails: Email 3, Animoca (in English); Email 4, Foresight Ventures (in English); Email 5, HKMA (in Chinese).
+
+Days 3-7 — follow-up: follow up after five working days on emails that have had no reply; accept interview invitations; and apply to ZA Bank, HSBC Digital, and Cyberport.
+
+### Closing line of the front section
+
+Start applying now! The first target is the Chinese email to HashKey!
+
 ## 中英對照雙語表 Bilingual Glossary
 
 | English | 中文 | 在投遞腳本中的作用 |
@@ -458,65 +539,117 @@ yipsaba@polyu-msc.ai
 ### 心智模型 1：弱連結比強連結更帶來新機會
 Granovetter (1973) 發現工作資訊多來自弱連結——認識但不熟的人連接著不同圈子。五個 LinkedIn 連線請求的價值不在「加好友」，而在把你的存在放入五個原本觸不到的資訊圈。連線附訊息說明來意，弱連結才會被激活。
 
+*English: Granovetter (1973) found that job information mostly comes from weak ties — people one knows but is not close to, who connect different circles. The value of the five LinkedIn connection requests is not in "adding friends" but in placing your presence inside five information circles that were previously out of reach. Only when a connection request carries a message explaining its purpose is a weak tie activated.*
+
 ### 心智模型 2：雙通道並行，互相背書
 LinkedIn 連線與 Email 投遞是兩條獨立通道：電郵進招聘流程，連線進人的記憶。HR 在 LinkedIn 見過你的名字，電郵就不完全是冷投遞。兩通道內容一致（同一組數字、同一連結），一致性本身產生信任。
+
+*English: LinkedIn connections and email applications are two independent channels: the email enters the recruitment process, while the connection enters a person's memory. If HR has seen your name on LinkedIn, the email is no longer entirely a cold application. The two channels carry consistent content (the same set of numbers, the same link), and that consistency itself generates trust.*
 
 ### 心智模型 3：新鮮證據打敗舊資歷
 15 日模擬結果是全套文件中最「新」的證據，證明能力現在進行時而非過去完成時。腳本把它放在每封訊息的前半段，正是利用 Cialdini (1984) 所說的權威與證據原則：具體、可查、剛發生。
 
+*English: The 15-day paper trading result is the "newest" piece of evidence in the whole set of documents, proving ability in the present continuous tense rather than the past perfect. The scripts place it in the first half of every message, precisely using the authority-and-evidence principle described by Cialdini (1984): concrete, verifiable, and just happened.*
+
 ### 心智模型 4：按受眾換語言與角度，證據不換
 HashKey/OSL 中文加合規角度，Animoca/Foresight 英文加生態與投資角度，HKMA 中文加政策角度。變的是框架，不變的是數字與連結。Spence (1973) 的訊號要可信，必須在所有通道保持同一成本結構。
+
+*English: HashKey and OSL get Chinese with a compliance angle, Animoca and Foresight get English with an ecosystem and investment angle, and the HKMA gets Chinese with a policy angle. What changes is the framing; what does not change is the numbers and the link. For a signal in Spence's (1973) sense to be credible, it must keep the same cost structure across every channel.*
 
 ### 心智模型 5：投遞順序是資訊策略
 先投最想去且回覆快的（HashKey 3-5 天），用早期回覆與面試經驗修正後續投遞；HKMA 回覆慢（7-14 天）放後段並行等待。順序表本質是把學習曲線排進日程。
 
+*English: Apply first to the place you most want to join and that replies quickly (HashKey, 3-5 days), and use early replies and interview experience to revise later applications; the HKMA, which replies slowly (7-14 days), goes later and is waited on in parallel. The ordering table is in essence a way of scheduling the learning curve.*
+
 期望回覆數與排序價值：
+
+*English: The expected number of replies and the value of the ordering:*
 
 $$ \mathbb{E}[\text{Replies}] = \sum_{j=1}^{8} p_j, \qquad \text{Learning value} \propto \sum_j p_j \cdot (\text{remaining applications after} j) $$
 
 回覆概率高且排得早的目標，學習價值最大——這支持 HashKey 排第一。
+
+*English: A target with a high reply probability placed early has the greatest learning value — which supports putting HashKey first.*
 
 ## 根本分歧 Fundamental Divergences（3）
 
 ### 分歧 1：連線訊息直接談職位，還是先建立關係？
 直接派：HR 時間有限，明說來意最有效率，腳本即採此路。關係派：先互動數週再提職位，成功率更高但週期長。對有明確招聘需求的團隊，直接派勝；對 HKMA 這類機構，腳本改談研究興趣而非職位，正是分寸所在。
 
+*English: The direct school: HR's time is limited, so stating your purpose plainly is most efficient, and the scripts take this route. The relationship school: interact for several weeks before mentioning a position, which gives a higher success rate but a longer cycle. For a team with a clear hiring need, the direct approach wins; for an institution such as the HKMA, the script instead talks about research interests rather than a position, and that is exactly where the sense of proportion lies. This is the first fundamental disagreement: whether to raise a position directly or build a relationship first.*
+
 ### 分歧 2：66.7% 勝率該不該做標題數字？
 支持：具體數字在 Subject 層就完成差異化，開啟率更高。反對：12 個交易的小樣本勝率統計意義有限，量化背景讀者會打折。腳本的平衡是數字照用、同時給出樣本量（12 trades）與環境（paper trading），讓讀者自行加權——透明使數字免於誇大指控。
+
+*English: In favour: a concrete number completes the differentiation already at the subject-line level, giving a higher open rate. Against: a win rate from a small sample of 12 trades has limited statistical meaning, and readers with a quantitative background will discount it. The scripts' balance is to use the number anyway while also giving the sample size (12 trades) and the environment (paper trading), letting readers weight it themselves — transparency keeps the number free from any charge of exaggeration. This is the second fundamental disagreement: whether the 66.7% win rate should be the headline number.*
 
 ### 分歧 3：群發效率與個人化成本如何取捨？
 五封電郵共用證據庫、只換角度與專屬句，是個人化成本曲線的甜點：每封額外投入約十分鐘，換取非群發的閱讀體驗。全個人化重寫邊際收益遞減，純群發則被一眼識破。
 
+*English: Five emails sharing one evidence base and changing only the angle and the bespoke sentence is the sweet spot of the personalisation cost curve: about ten extra minutes per email buys a reading experience that does not feel mass-sent. Fully personalised rewriting has diminishing marginal returns, while pure mass mailing is seen through at a glance. This is the third fundamental disagreement: how to trade off mass-sending efficiency against the cost of personalisation.*
+
 ## 深度問題 Deep Questions（10）
 
 1. 五個連線對象是查證過的真人 HR，還是公司頁面隨機員工？
+
+   *English: Are the five connection targets verified, real HR people, or random employees from the company page?*
 2. 連線訊息在手機上顯示的前兩行，包含數字鉤子嗎？
+
+   *English: Do the first two lines of the connection message as shown on a phone contain the numerical hook?*
 3. 電郵 Subject 在收件匣列表截斷後，職位與數字還看得見嗎？
+
+   *English: After the email subject is truncated in the inbox list, are the position and the number still visible?*
 4. 每封電郵的專屬句，換成競爭對手名字還成立嗎？
+
+   *English: If the bespoke sentence in each email had a competitor's name substituted in, would it still hold?*
 5. 結果連結點開後，第一屏就是 66.7% 等頭條數字嗎？
+
+   *English: When the results link is opened, are the headline numbers such as 66.7% on the first screen?*
 6. 中文電郵的書面語與口語比例，符合收件機構的正式程度嗎？
+
+   *English: Does the ratio of written to spoken language in the Chinese emails match the formality of the receiving institution?*
 7. HKMA 版本是否避免了過度推銷交易績效，改以政策研究為主軸？
+
+   *English: Does the HKMA version avoid overselling trading performance and instead take policy research as its main thread?*
 8. 跟進信帶來新進展，還是只重複原申請？
+
+   *English: Does the follow-up letter bring new progress, or does it merely repeat the original application?*
 9. 八間公司的投遞與跟進日期，全部進了追蹤表與日曆嗎？
+
+   *English: Have the application and follow-up dates for all eight companies gone into a tracking table and a calendar?*
 10. 若 HashKey 明天邀面試，你能否逐一展開每個數字的計算與限制？
+
+   *English: If HashKey invited you to interview tomorrow, could you unpack the calculation and the limitations of every number one by one?*
 
 ## Deep Dive 1：LinkedIn 連線訊息的微結構
 五則訊息共用骨架：身份一句、證據兩句、連結一行、連線理由一句。差異在證據選擇：交易所與基金版放模擬數字，Animoca 版放技能清單，HKMA 版放研究主題。這是同一證據庫按受眾興趣排序的示範。長度控制在連線請求字元上限內且手機一屏讀完，是硬約束也是紀律。
 
+*English: The five messages share one skeleton: one sentence of identity, two sentences of evidence, one line of link, and one sentence giving the reason to connect. The difference lies in the choice of evidence: the exchange and fund versions carry the paper trading numbers, the Animoca version carries a skills list, and the HKMA version carries research topics. This demonstrates the same evidence base being ordered by audience interest. Keeping the length within the connection-request character limit and readable on one phone screen is both a hard constraint and a discipline.*
+
 ## Deep Dive 2：中文電郵的語域拿捏
 HashKey 與 OSL 版本用正式書面語開頭（敬啟者、順頌商祺）夾粵語敘述（「完成咗」「係」），呈現本地專業人士的真實語感。風險是正式程度不一致；深化建議是投遞前通讀一次，決定全書面或維持現風格，兩者皆可，搖擺最忌。HKMA 版本語域最克制，符合政府機構預期。
+
+*English: The HashKey and OSL versions open in formal written Chinese (the formal salutation and closing) interspersed with Cantonese narration, presenting the real voice of a local professional. The risk is inconsistent formality; the deeper suggestion is to read it through once before sending and decide either on fully written Chinese or on keeping the present style — either is acceptable, and wavering is what to avoid most. The HKMA version has the most restrained register, matching what a government institution expects.*
 
 ## Deep Dive 3：數字的三層防禦
 每個頭條數字配三層防禦：樣本量（12 trades、47 signals）、環境（paper trading、1-15 June 2026）、連結（結果頁）。質疑者沿連結查證，查證通過則信任加倍；這正是 Kahneman (2011) 所說系統二審查被滿足後，系統一的好感得以保留。
 
+*English: Every headline number comes with three layers of defence: sample size (12 trades, 47 signals), environment (paper trading, 1-15 June 2026), and the link (the results page). A sceptic follows the link to verify, and if verification passes, trust doubles; this is exactly what Kahneman (2011) described, in that once System 2 scrutiny is satisfied, System 1 goodwill can be retained.*
+
 勝率的統計不確定性應心中有數，12 個交易下 66.7% 的標準誤約為：
+
+*English: The statistical uncertainty of the win rate should be kept in mind; with 12 trades, the standard error of 66.7% is approximately:*
 
 $$ \text{SE}(\hat{p}) = \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = \sqrt{\frac{0.667 \times 0.333}{12}} \approx 0.136 $$
 
 即真實勝率的置信區間很寬。面試主動承認這一點，並轉向期望值與回撤控制，是成熟量化思維的標誌。
 
+*English: That is, the confidence interval for the true win rate is very wide. Acknowledging this proactively in an interview and turning to expectancy and drawdown control is the mark of mature quantitative thinking.*
+
 ## Deep Dive 4：跟進節奏與放棄規則
 5 個工作天跟進一次，帶來新進展；再等 7-10 天可第二次跟進，之後轉入長期弱連結維護。放棄規則保護品牌：糾纏的求職者被記住的方式是負面的。Dunbar (1992) 的社交圈層提醒，維護弱連結靠低頻高價值接觸，不是高頻催促。
+
+*English: Follow up once after five working days, bringing new progress; after waiting another 7-10 days a second follow-up is possible, after which the contact moves into long-term weak-tie maintenance. The abandonment rule protects one's brand: a pestering job seeker is remembered in a negative way. Dunbar's (1992) social circles remind us that maintaining weak ties relies on low-frequency, high-value contact, not high-frequency chasing.*
 
 跟進的邊際價值遞減可寫成：
 
@@ -524,8 +657,12 @@ $$ V_k = V_0 \cdot \delta^{k}, \quad 0 < \delta < 1 $$
 
 第 $k$ 次跟進價值以 $\delta$ 衰減；當 $V_k$ 低於打擾成本，停止跟進。
 
+*English: The value of the $k$-th follow-up decays by $\delta$; when $V_k$ falls below the cost of bothering the recipient, stop following up.*
+
 ## Deep Dive 5：從投遞到面試的銜接
 回覆來臨時，腳本的任務結束，證據的任務開始：重讀結果頁、論文、迴歸診斷，準備三個故事（HTF filter 如何把勝率 50% 拉到 75%、最差一筆交易、47 個訊號為何只做 12 個）。投遞文件裡的每個主張都要有面試版的展開，否則文件寫得越好，落差越大。
+
+*English: When a reply arrives, the scripts' task ends and the evidence's task begins: re-read the results page, the paper, and the regression diagnostics, and prepare three stories (how the HTF filter pulled the win rate from 50% to 75%, the worst single trade, and why only 12 of 47 signals were traded). Every claim in the application documents needs an interview version that expands it; otherwise, the better the documents are written, the bigger the gap.*
 
 ```mermaid
 flowchart TD
@@ -612,32 +749,52 @@ ZA HSBC Cyberport:2026-06-22, 3d
 ## 詳解 1：Search keyword 為何寫進腳本
 連線前先找對人：關鍵詞搜尋加公司頁 People 分頁，確保訊息到 HR 或人才團隊手上。發給隨機員工等於沒發，腳本把找人步驟也標準化了。
 
+*English: Find the right person before connecting: a keyword search plus the People tab on the company page ensures the message reaches HR or the talent team. Sending it to a random employee is the same as not sending it, so the scripts standardise the step of finding the person as well.*
+
 ## 詳解 2：Animoca 連線版為何不放數字
 Animoca 是 Web3 生態集團，招聘興趣點在生態理解與 AI 自動化廣度，技能清單比交易數字更對題。證據選擇服從受眾，這是五則訊息最大的差異設計。
+
+*English: Animoca is a Web3 ecosystem group whose hiring interest lies in ecosystem understanding and breadth in AI automation, so a skills list is more on-topic than trading numbers. Evidence selection obeys the audience, and this is the biggest differentiating design choice among the five messages.*
 
 ## 詳解 3：HKMA 連線版為何談研究不談職位
 監管機構招聘流程正式，冷訊息直談職位易顯唐突；談 e-HKD 與 VASP 研究興趣，既展示專業又留有餘地。分寸感本身是政策崗位的入場券。
 
+*English: A regulator's hiring process is formal, and a cold message talking directly about a position easily seems abrupt; talking about research interests in e-HKD and VASP both shows professionalism and leaves room to manoeuvre. A sense of proportion is itself the entry ticket to a policy role.*
+
 ## 詳解 4：Subject 放入勝率的取捨
 Subject 是開啟率的戰場，66.7% 是最強鉤子；代價是小樣本質疑。配合內文樣本量與環境標籤，鉤子與誠信可以兼得。
+
+*English: The subject line is the battlefield of the open rate, and 66.7% is the strongest hook; the cost is small-sample scepticism. Combined with the sample size and environment label in the body, the hook and integrity can both be had.*
 
 ## 詳解 5：0.75% per trade 風險設定的訊號
 HashKey 版寫明每筆風險 0.75%，向交易背景讀者傳遞倉位紀律。懂的人一眼看出這是專業語言，不懂的人也不受影響——精準的受眾密碼。
 
+*English: The HashKey version states a 0.75% risk per trade, conveying position-sizing discipline to readers with a trading background. Those who understand see at a glance that this is professional language, and those who do not are unaffected — a precise audience code.*
+
 ## 詳解 6：47 signals 只做 12 trades 的故事
 選擇率約四分之一，證明系統有拒絕能力。面試時這是最好的紀律故事：不做什麼與做什麼同等重要。
+
+*English: A selection rate of about one in four proves the system has the ability to refuse. In an interview this is the best discipline story: what one does not do matters as much as what one does.*
 
 ## 詳解 7：HTF filter 50% → 75% 的敘事價值
 這是「發現問題—改進—量測」的完整小故事，比靜態勝率更能證明研究能力。每封電郵都放它，因為它展示的是過程而非運氣。
 
+*English: This is a complete little story of "discover a problem, improve, measure", which proves research ability better than a static win rate. Every email includes it, because what it shows is process rather than luck.*
+
 ## 詳解 8：英文版專屬句的填寫方法
 Animoca 版方括號內給三個方向（Web3+Metaverse 布局、GameFi 願景、AI 自動化），投遞時選一並具體化到公司近半年動態，三選一全寫等於沒選。
+
+*English: The Animoca version's brackets give three directions (Web3 and Metaverse positioning, a GameFi vision, and AI automation); when applying, choose one and make it concrete with reference to the company's developments over the past six months, because writing all three choices is the same as choosing none.*
 
 ## 詳解 9：跟進信加入新進展的改動
 本版跟進信在原文骨架上加一句持續驗證代理、願分享最新結果，使跟進帶來新信息而非單純催促，符合 Deep Dive 4 的原則。
 
+*English: This version's follow-up letter adds to the original skeleton one sentence about continuing to validate the agent and being glad to share the latest results, so that the follow-up brings new information rather than mere chasing, in line with the principle of Deep Dive 4.*
+
 ## 詳解 10：第二波目標的定位
 ZA Bank、HSBC Digital、Cyberport 是第二波：數字銀行與創科機構，角度從交易績效轉向數字經濟與 AI 應用。第一波的學習直接修正第二波的專屬句。
+
+*English: ZA Bank, HSBC Digital, and Cyberport form the second wave: digital banks and innovation-and-technology institutions, where the angle shifts from trading performance to the digital economy and AI applications. What is learned from the first wave directly revises the bespoke sentences of the second wave.*
 
 ---
 
