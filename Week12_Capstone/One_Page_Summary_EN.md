@@ -50,11 +50,22 @@ Available for full-time positions from **September 2026**. Open to internships, 
 
 ----- 投遞版原文結束 -----
 
+## English Translation of the Front Matter (labelled translation section)
+
+*This section translates, in order, the Chinese front-matter units that precede the submittable original above. It is not part of the submittable original and must not be sent with it. The submittable original itself is already in English and is reproduced unchanged above, with no interleaving.*
+
+1. **Opening note:** This document has two parts: the front part, "Submission version (original)", preserves the full one-page text and can be submitted directly; the deepening appendix that follows is for interview preparation and self-review, and is not sent with the submission version.
+2. **How to use it:** Copy the original text between the divider lines in this section and submit it directly, keeping the one-page version's original meaning and personal details unchanged.
+3. **Appendix note:** The deepening appendix after this section is study and interview-preparation material, and is not sent with the submission version.
+4. **Divider lines:** "Submission-version original begins" and "Submission-version original ends" mark the exact boundaries of the unchanged text to be copied.
+
 ---
 
 ## 深化附錄（不隨投遞版寄出）
 
 以下內容把投遞版每一句主張拆開：證據在哪、邊界在哪、面試被追問時如何誠實作答。它不新增經歷、不改資歷，只提高可覆核性。
+
+*English translation:* What follows takes apart every claim in the submission version: where the evidence is, where the boundary lies, and how to answer honestly when pressed in an interview. It adds no experience and changes no credentials; it only improves verifiability.
 
 ## 中英對照雙語表（Bilingual Glossary）
 
@@ -79,6 +90,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **如何使用（How to use it）**：Answer interviews as claim → deliverable → verifiable detail
 - **邊界與失效條件（Boundary）**：A claim without a deliverable gets deleted, not decorated
 - **自檢（核心心智模型 1：Evidence Chain over Adjectives 證據鏈）**：面試前用一分鐘講出「Every competency claim must point to a deliverable」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
+  *English translation (Self-check, 1): Before the interview, spend one minute stating in which deliverable, and on which page, the evidence for "Every competency claim must point to a deliverable"; if you cannot name a specific location, delete that claim from the submission version or downgrade it to a learning goal.*
 
 ### 核心心智模型 2：Honest Equivalence 誠實等效
 
@@ -86,6 +98,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **如何使用（How to use it）**：State the self-study nature plainly when asked
 - **邊界與失效條件（Boundary）**：Ambiguity here zeroes the credibility of everything else
 - **自檢（核心心智模型 2：Honest Equivalence 誠實等效）**：面試前用一分鐘講出「A 12-week self-study programme equivalent in scope is not a conferred degree」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
+  *English translation (Self-check, 2): In a one-minute pre-interview check, pinpoint the deliverable and page that evidence "A 12-week self-study programme equivalent in scope is not a conferred degree"; where no concrete location can be named, remove the claim from the submission version or recast it as a learning goal.*
 
 ### 核心心智模型 3：Bridge Positioning 橋樑定位
 
@@ -93,6 +106,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **如何使用（How to use it）**：Show both vocabularies and translate between them
 - **邊界與失效條件（Boundary）**：Bridging without depth on either side reads as shallowness
 - **自檢（核心心智模型 3：Bridge Positioning 橋樑定位）**：面試前用一分鐘講出「Value lies in bridging traditional finance and Web3 markets」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
+  *English translation (Self-check, 3): Give yourself sixty seconds before the interview to locate, by deliverable and page, the support for "Value lies in bridging traditional finance and Web3 markets"; if the specific location escapes you, cut that claim from the submission version or demote it to a learning objective.*
 
 ### 核心心智模型 4：Toolchain Loop 工具閉環
 
@@ -100,6 +114,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **如何使用（How to use it）**：Demo in data-flow order
 - **邊界與失效條件（Boundary）**：Isolated artefacts persuade half as much
 - **自檢（核心心智模型 4：Toolchain Loop 工具閉環）**：面試前用一分鐘講出「Dashboard produces signals, agent executes, paper explains」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
+  *English translation (Self-check, 4): Ahead of the interview, use one minute to name the exact deliverable and page backing "Dashboard produces signals, agent executes, paper explains"; failing a specific location, strike the claim from the submission version or lower it to a learning goal.*
 
 ### 核心心智模型 5：Availability as Signal 到職訊號
 
@@ -107,6 +122,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **如何使用（How to use it）**：Offer concrete scheduling options
 - **邊界與失效條件（Boundary）**：Vague availability reads as unpreparedness
 - **自檢（核心心智模型 5：Availability as Signal 到職訊號）**：面試前用一分鐘講出「Full-time from September 2026, collaborations immediately」的證據在哪份交付物、哪一頁；講不出具體位置，就把這條主張從投遞版刪去或降級為學習目標。
+  *English translation (Self-check, 5): As a final one-minute rehearsal, say precisely which deliverable and which page substantiate "Full-time from September 2026, collaborations immediately"; if no precise location comes to mind, take that claim out of the submission version or reclassify it as a learning goal.*
 
 ## 3 個根本分歧（Three Fundamental Disagreements）
 
@@ -116,6 +132,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **立場乙（Position B）**：Unverifiable self-study shifts risk to the employer
 - **裁決測試（Decisive test）**：Lower verification cost with inspectable artefacts and live walkthroughs
 - **本文件的暫定態度（根本分歧 1：How should self-study be valued in hiring?）**：先按裁決測試行動——Lower verification cost with inspectable artefacts and live walkthroughs；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
+  *English translation (This document's provisional stance, disagreement 1): Act first on the decisive test — Lower verification cost with inspectable artefacts and live walkthroughs; if the other party reacts contrary to expectation, record their exact words and adjust the emphasis in the next version, but do not change the factual content.*
 
 ### 根本分歧 2：Is ICT a professional skill or retail-trading dialect?
 
@@ -123,6 +140,7 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **立場乙（Position B）**：The ICT label may be discounted by institutions
 - **裁決測試（Decisive test）**：Restate in generic order-flow terms and show detection logic
 - **本文件的暫定態度（根本分歧 2：Is ICT a professional skill or retail-trading dialect?）**：先按裁決測試行動——Restate in generic order-flow terms and show detection logic；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
+  *English translation (This document's provisional stance, disagreement 2): Start by following the decisive test — Restate in generic order-flow terms and show detection logic; should the response run opposite to what was expected, note the exact wording and shift the emphasis in the next version, leaving the facts untouched.*
 
 ### 根本分歧 3：Breadth (digital economics) or depth (quant)?
 
@@ -130,10 +148,13 @@ Available for full-time positions from **September 2026**. Open to internships, 
 - **立場乙（Position B）**：Specialisation is easier to hire
 - **裁決測試（Decisive test）**：Reorder emphasis per role without changing facts
 - **本文件的暫定態度（根本分歧 3：Breadth (digital economics) or depth (quant)?）**：先按裁決測試行動——Reorder emphasis per role without changing facts；若對方反應與預期相反，記錄原話並在下一版調整強調點，但不改事實內容。
+  *English translation (This document's provisional stance, disagreement 3): Proceed initially by the decisive test — Reorder emphasis per role without changing facts; if the reaction is the reverse of what was anticipated, log the verbatim response and rebalance the emphasis in the next version, without altering any factual content.*
 
 ## 形式模型與方程（Formal Models）
 
 以下方程是思考工具，不是業績承諾；每個符號都在方程後定義，讀者可代入自己的數字覆核。
+
+*English translation:* The equations below are thinking tools, not performance promises; every symbol is defined after its equation, and readers can substitute their own numbers to check them.
 
 ### 方程 1：Signal Selectivity 選擇率
 
@@ -182,6 +203,8 @@ $$
 | Goldfarb & Tucker (2019) | Digital economics: falling search, replication, transport, tracking, verification costs | Ground digital-economics claims in these five costs |
 
 引用學者的目的不是借權威背書，而是借他們的判準自我約束：凡結論強於證據之處，都要按上表降級表述。
+
+*English translation:* The point of citing scholars is not to borrow authority as endorsement, but to borrow their criteria for self-restraint: wherever a conclusion is stronger than the evidence, downgrade the wording in line with the table above.
 
 ## 圖解（Diagrams）
 
@@ -273,6 +296,8 @@ pie title 注意力分配 Attention allocation (illustrative)
 
 六圖刻意使用六種不同圖型：流程、時序、狀態、概念、時間與比例各答一條不同的問題，避免一張圖承擔全部解釋。
 
+*English translation:* The six diagrams deliberately use six different diagram types: flowchart, sequence, state, concept, timeline and proportion each answer a different question, so that no single diagram has to carry the whole explanation.
+
 ## 10 條深度問題（Ten Deep Questions）
 
 ### 深度問題 1：How do you answer questions about 'equivalent to an MSc'?
@@ -281,11 +306,15 @@ State plainly: a rigorous 12-week self-study programme covering the scope of Pol
 
 **追問（深度問題 1：How do you answer questions about 'equivalent to an MSc'?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
+**English translation (Follow-up, Deep Question 1: How do you answer questions about 'equivalent to an MSc'?):** If the interviewer's answer runs contrary to my expectation, I first acknowledge their criterion, then point to which sentence of the submission version I would change and which evidence I would add; the change goes into the review record, and no new experience is invented on the spot.
+
 ### 深度問題 2：What is the research paper's one-sentence thesis?
 
 Applying ICT Smart Money Concepts with the OpenClaw agent to analyse liquidity dynamics in Hong Kong crypto markets — problem, method and finding in one breath, detail on demand.
 
 **追問（深度問題 2：What is the research paper's one-sentence thesis?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
+
+**English translation (Follow-up, Deep Question 2: What is the research paper's one-sentence thesis?):** Should the interviewer respond opposite to what I expected, I would first accept their standard, then identify the submission-version wording I would revise and the evidence I would supply; any change is entered in the review log; no new experience is made up in the moment.
 
 ### 深度問題 3：How is the dashboard's detection logic validated?
 
@@ -293,11 +322,15 @@ Explain how Order Block and Fair Value Gap definitions became code conditions, h
 
 **追問（深度問題 3：How is the dashboard's detection logic validated?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
+**English translation (Follow-up, Deep Question 3: How is the dashboard's detection logic validated?):** If the interviewer's view differs from my expectation in the opposite direction, I begin by recognising their criterion, then specify which submission sentence I would amend and what evidence I would add; the amendment is written into the review record, without fabricating new experience there and then.
+
 ### 深度問題 4：What do paper-trading results prove and not prove?
 
 They prove the system runs, rules execute and logs audit. They do not prove live profitability. Volunteering the second half is exactly the honesty quant roles screen for.
 
 **追問（深度問題 4：What do paper-trading results prove and not prove?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
+
+**English translation (Follow-up, Deep Question 4: What do paper-trading results prove and not prove?):** Were the interviewer's answer the reverse of my expectation, I would first concede their criterion, then indicate which line of the submission version I would alter and which supporting evidence I would provide; that change is logged for review, and no new experience is improvised on the spot.
 
 ### 深度問題 5：What is the econometric model's main limitation?
 
@@ -305,11 +338,15 @@ Identification: AI adoption and workforce change may be jointly driven. Naming t
 
 **追問（深度問題 5：What is the econometric model's main limitation?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
+**English translation (Follow-up, Deep Question 5: What is the econometric model's main limitation?):** If the interviewer answers against my expectation, my first step is to acknowledge their criterion, and my next is to name the submission-version sentence I would change and the evidence I would add; the revision is recorded in the review notes; new experience is not invented on the spot.
+
 ### 深度問題 6：Why Hong Kong Web3 specifically?
 
 VASP licensing, the e-HKD pilot and licensed local platforms give regulatory clarity; compliance-aware quant and research talent has durable value in a regulated hub.
 
 **追問（深度問題 6：Why Hong Kong Web3 specifically?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
+
+**English translation (Follow-up, Deep Question 6: Why Hong Kong Web3 specifically?):** Should the interviewer's response contradict my expectation, I first accept the criterion they are applying, then state which submission wording I would adjust and which evidence I would bring in; the adjustment goes into the review record, and no new experience is created on the spot.
 
 ### 深度問題 7：How do mindmaps demonstrate value?
 
@@ -317,11 +354,15 @@ The AI Use-Case and Metaverse Ecosystem maps show structured synthesis; walk one
 
 **追問（深度問題 7：How do mindmaps demonstrate value?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
+**English translation (Follow-up, Deep Question 7: How do mindmaps demonstrate value?):** If the interviewer's answer is opposite to what I anticipated, I start by acknowledging their criterion, then set out the submission sentence I would rewrite and the evidence I would add; any such change is entered in the review log, with no new experience invented in the moment.
+
 ### 深度問題 8：What can you do before September 2026?
 
 The original offers internships, research collaborations and consulting immediately — convert 'immediately' into schedulable hours and deliverables.
 
 **追問（深度問題 8：What can you do before September 2026?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
+
+**English translation (Follow-up, Deep Question 8: What can you do before September 2026?):** Were the interviewer to answer contrary to my expectation, I would first recognise their criterion, then point out which submission-version line I would change and what evidence I would add; the change is written into the review record; no new experience is fabricated on the spot.
 
 ### 深度問題 9：Do three target roles look unfocused?
 
@@ -329,11 +370,15 @@ Quantitative Analyst, Trading Strategist and Web3 Research Analyst share one evi
 
 **追問（深度問題 9：Do three target roles look unfocused?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
 
+**English translation (Follow-up, Deep Question 9: Do three target roles look unfocused?):** If the interviewer's response runs against my expectation, I first acknowledge their criterion, then identify the submission sentence I would revise and the evidence I would supply; that revision is logged for review, and no new experience is made up there and then.
+
 ### 深度問題 10：How do you use five interview minutes?
 
 One minute background and honest positioning, two on the deliverable chain (paper → dashboard → agent), one on regulation, one on availability and questions. Allocation itself signals judgement.
 
 **追問（深度問題 10：How do you use five interview minutes?）**：若面試官的答案與我的預期相反，我先承認對方判準，再指出我會改哪一句投遞版表述、補哪份證據；改動寫入覆核記錄，不即場編造新經歷。
+
+**English translation (Follow-up, Deep Question 10: How do you use five interview minutes?):** Should the interviewer's answer differ from my expectation in the opposite direction, I begin by accepting their criterion, then specify which submission wording I would amend and which evidence I would provide; the amendment is recorded in the review notes, without inventing new experience on the spot.
 
 ## Deep Dive 專題（Five Deep Dives）
 
@@ -407,6 +452,8 @@ One page forces selection: five deliverables, four competencies, objective, avai
 
 **常見誤讀（詳解 1：The one-page constraint）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
+**English translation (Common misreading, Detailed Explanation 1: The one-page constraint):** Reading this section as a declaration of attitude rather than an executable check; the correct reading is to verify, item by item, the numbers, dates and deliverable locations mentioned here; any sentence that cannot be verified is deleted, not rescued by tone.
+
 ### 詳解 2：Identity and contact consistency
 
 Name, email, LinkedIn and GitHub must match across platforms; cross-checking is the employer's first verification step. Any mismatch reads as carelessness or worse.
@@ -414,6 +461,8 @@ Name, email, LinkedIn and GitHub must match across platforms; cross-checking is 
 **例子／對照（Example）**：Open every link before sending and proofread the email character by character — cheapest check, highest return.
 
 **常見誤讀（詳解 2：Identity and contact consistency）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
+
+**English translation (Common misreading, Detailed Explanation 2: Identity and contact consistency):** Treating this section as a statement of attitude instead of a check that can be carried out; it should be read by verifying each number, date and deliverable location it mentions; a sentence that cannot be checked is removed rather than propped up by tone.
 
 ### 詳解 3：What 'rigorous' must mean
 
@@ -423,6 +472,8 @@ Rigour is proven by structure: twelve themed weeks, deliverables, a paper and co
 
 **常見誤讀（詳解 3：What 'rigorous' must mean）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
+**English translation (Common misreading, Detailed Explanation 3: What 'rigorous' must mean):** Taking this section as an attitude manifesto rather than an actionable check; the right approach is to check, one by one, the figures, dates and deliverable locations named in it; whatever cannot be verified is cut; tone is not used to paper over it.
+
 ### 詳解 4：Translating ICT into generic language
 
 Order Block, Fair Value Gap and liquidity translate to order-flow zones, imbalance areas and liquidity pools. Fluency in both dialects shows understanding rather than memorised jargon.
@@ -430,6 +481,8 @@ Order Block, Fair Value Gap and liquidity translate to order-flow zones, imbalan
 **例子／對照（Example）**：If the interviewer does not use the ICT frame, switch dialect immediately — same content, different labels.
 
 **常見誤讀（詳解 4：Translating ICT into generic language）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
+
+**English translation (Common misreading, Detailed Explanation 4: Translating ICT into generic language):** Reading the section as a declaration of intent instead of an executable check; properly read, it means verifying item by item the numbers, dates and deliverable locations it cites; any unverifiable sentence is deleted, not saved by its tone.
 
 ### 詳解 5：Showing Python automation
 
@@ -439,6 +492,8 @@ Present three things: inputs, logic conditions, and how JSON output is consumed 
 
 **常見誤讀（詳解 5：Showing Python automation）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
+**English translation (Common misreading, Detailed Explanation 5: Showing Python automation):** Treating this section as a posture statement rather than a check to be executed; the correct reading verifies, item by item, the numbers, dates and deliverable locations mentioned; sentences that cannot be verified come out; tone does not rescue them.
+
 ### 詳解 6：Regulation as working knowledge
 
 VASP, PDPO and e-HKD must each connect to a work scene: VASP bounds what a platform may do, PDPO governs user-data handling, e-HKD affects settlement and product design. Unconnected regulation is a word list.
@@ -446,6 +501,8 @@ VASP, PDPO and e-HKD must each connect to a work scene: VASP bounds what a platf
 **例子／對照（Example）**：In research work, regulatory change is a layer of the analysis framework, not background decoration.
 
 **常見誤讀（詳解 6：Regulation as working knowledge）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
+
+**English translation (Common misreading, Detailed Explanation 6: Regulation as working knowledge):** Taking this section for an attitude declaration instead of an executable check; it should be read by checking each number, date and deliverable location it refers to; anything that cannot be checked is deleted rather than covered by tone.
 
 ### 詳解 7：The objective sentence's risk
 
@@ -455,6 +512,8 @@ Seeking opportunities to apply quant strategies, AI automation and digital-econo
 
 **常見誤讀（詳解 7：The objective sentence's risk）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
+**English translation (Common misreading, Detailed Explanation 7: The objective sentence's risk):** Reading this section as a statement of attitude rather than an actionable check; the proper reading is to verify, one by one, the figures, dates and deliverable locations mentioned here; a sentence that cannot be verified is removed, not redeemed by tone.
+
 ### 詳解 8：Internship-to-full-time narrative
 
 Immediate internship, full-time from September: the narrative is prove first, then commit. It lowers the employer's trial cost and shows the applicant understands employer risk — perspective-taking is itself a signal.
@@ -462,6 +521,8 @@ Immediate internship, full-time from September: the narrative is prove first, th
 **例子／對照（Example）**：Define internship output in advance so conversion rests on evidence, not impressions.
 
 **常見誤讀（詳解 8：Internship-to-full-time narrative）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
+
+**English translation (Common misreading, Detailed Explanation 8: Internship-to-full-time narrative):** Treating the section as a manifesto of attitude instead of a check that can be performed; correctly read, it requires verifying item by item the numbers, dates and deliverable locations it names; whatever cannot be checked is cut, without relying on tone to compensate.
 
 ### 詳解 9：Reviewing rejections
 
@@ -471,6 +532,8 @@ Silence after applying triggers review of three things: role fit, evidence-chain
 
 **常見誤讀（詳解 9：Reviewing rejections）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
 
+**English translation (Common misreading, Detailed Explanation 9: Reviewing rejections):** Taking this section as a declaration of attitude rather than an executable check; the right reading checks, item by item, the numbers, dates and deliverable locations mentioned in it; any sentence failing verification is deleted, not rescued by tone.
+
 ### 詳解 10：Maintaining the appendix boundary
 
 The appendix may evolve with interview experience; the submission original does not move. Stable personal facts plus improving preparation, never contaminating each other.
@@ -478,6 +541,8 @@ The appendix may evolve with interview experience; the submission original does 
 **例子／對照（Example）**：After each interview, add new questions to your personal notes so the appendix sharpens with use.
 
 **常見誤讀（詳解 10：Maintaining the appendix boundary）**：把這一節讀成態度宣言而非可執行檢查；正確讀法是逐項核對本節提到的數字、日期與交付物位置，核對不到的句子就刪去，不靠語氣補救。
+
+**English translation (Common misreading, Detailed Explanation 10: Maintaining the appendix boundary):** Reading this section as an attitude statement instead of an executable check; it should be read by verifying each number, date and deliverable location it mentions, item by item; unverifiable sentences are removed; tone is never the remedy.
 
 ## Closing 結語
 
